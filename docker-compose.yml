@@ -1,0 +1,8 @@
+services:
+  qr-audio:
+    build: .
+    ports:
+      - "3111:3111"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

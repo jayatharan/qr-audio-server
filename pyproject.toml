@@ -1,0 +1,12 @@
+[project]
+name = "qr-audio"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "motia>=1.0.4rc1",
+    "openpyxl>=3.1",
+    "Pillow>=10.0",
+    "pydub>=0.25",
+]
