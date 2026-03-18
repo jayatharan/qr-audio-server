@@ -21,13 +21,20 @@ RUN pnpm install --frozen-lockfile
 COPY pyproject.toml uv.lock ./
 RUN uv sync --frozen --no-dev
 
+# Install iii engine and CLI from the official release installer
+RUN curl -fsSL https://install.iii.dev/iii/main/install.sh \
+    | BIN_DIR=/usr/local/bin sh -s -- --no-cli
+
 # Copy source
 COPY src/ ./src/
 COPY iii-config.docker.yaml ./
+
+# Build the Node worker bundle used by the iii engine config
+RUN node_modules/.bin/motia-iii dev
 
 # Create data directories
 RUN mkdir -p data/files/source data/files/processed data/files/tmp data/state_store.db data/streams_store
 
 EXPOSE 3111
 
-CMD ["node_modules/.bin/motia-iii", "-c", "iii-config.docker.yaml"]
+CMD ["iii", "-c", "iii-config.docker.yaml"]

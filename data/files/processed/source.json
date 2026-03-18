@@ -1,0 +1,278 @@
+{
+  "English": [
+    {
+      "id": 1,
+      "name": "Tank 1",
+      "description": "Description 1",
+      "image_path": "images/001.png",
+      "audio_path": "audios/en/001.m4a",
+      "image_ready": true,
+      "audio_ready": true
+    },
+    {
+      "id": 2,
+      "name": "Tank 2",
+      "description": "Description 2",
+      "image_path": "images/002.png",
+      "audio_path": "audios/en/002.m4a",
+      "image_ready": true,
+      "audio_ready": true
+    },
+    {
+      "id": 3,
+      "name": "Tank 3",
+      "description": "Description 3",
+      "image_path": "images/003.png",
+      "audio_path": "audios/en/003.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 4,
+      "name": "Tank 4",
+      "description": "Description 4",
+      "image_path": "images/004.png",
+      "audio_path": "audios/en/004.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 5,
+      "name": "Tank 5",
+      "description": "Description 5",
+      "image_path": "images/005.png",
+      "audio_path": "audios/en/005.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 6,
+      "name": "Tank 6",
+      "description": "Description 6",
+      "image_path": "images/006.png",
+      "audio_path": "audios/en/006.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 7,
+      "name": "Tank 7",
+      "description": "Description 7",
+      "image_path": "images/007.png",
+      "audio_path": "audios/en/007.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 8,
+      "name": "Tank 8",
+      "description": "Description 8",
+      "image_path": "images/008.png",
+      "audio_path": "audios/en/008.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 9,
+      "name": "Tank 9",
+      "description": "Description 9",
+      "image_path": "images/009.png",
+      "audio_path": "audios/en/009.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 10,
+      "name": "Tank 10",
+      "description": "Description 10",
+      "image_path": "images/010.png",
+      "audio_path": "audios/en/010.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    }
+  ],
+  "French": [
+    {
+      "id": 1,
+      "name": "Char Leclerc",
+      "description": "Char de combat principal français moderne avec canon de 120mm",
+      "image_path": "images/001.png",
+      "audio_path": "audios/fr/001.m4a",
+      "image_ready": true,
+      "audio_ready": true
+    },
+    {
+      "id": 2,
+      "name": "AMX-30",
+      "description": "Char de combat principal des années 1960-1970",
+      "image_path": "images/002.png",
+      "audio_path": "audios/fr/002.m4a",
+      "image_ready": true,
+      "audio_ready": true
+    },
+    {
+      "id": 3,
+      "name": "Char B1",
+      "description": "Char lourd français de la Seconde Guerre mondiale",
+      "image_path": "images/003.png",
+      "audio_path": "audios/fr/003.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 4,
+      "name": "Somua S35",
+      "description": "Char de cavalerie rapide des années 1930",
+      "image_path": "images/004.png",
+      "audio_path": "audios/fr/004.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 5,
+      "name": "Renault FT",
+      "description": "Premier char moderne avec tourelle rotative complète",
+      "image_path": "images/005.png",
+      "audio_path": "audios/fr/005.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 6,
+      "name": "AMX-13",
+      "description": "Char léger à canon oscillant post-guerre",
+      "image_path": "images/006.png",
+      "audio_path": "audios/fr/006.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 7,
+      "name": "ARL 44",
+      "description": "Char lourd de l après-guerre basé sur le Tiger",
+      "image_path": "images/007.png",
+      "audio_path": "audios/fr/007.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 8,
+      "name": "Char 2C",
+      "description": "Char super-lourd de la Première Guerre mondiale",
+      "image_path": "images/008.png",
+      "audio_path": "audios/fr/008.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 9,
+      "name": "Panhard EBR",
+      "description": "Véhicule blindé de reconnaissance à roues",
+      "image_path": "images/009.png",
+      "audio_path": "audios/fr/009.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 10,
+      "name": "AMX-50",
+      "description": "Projet de char lourd avec tourelle oscillante",
+      "image_path": "images/010.png",
+      "audio_path": "audios/fr/010.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    }
+  ],
+  "Germany": [
+    {
+      "id": 1,
+      "name": "Leopard 2",
+      "description": "Deutscher Kampfpanzer der neuesten Generation mit 120mm Glattrohr",
+      "image_path": "images/001.png",
+      "audio_path": "audios/de/001.m4a",
+      "image_ready": true,
+      "audio_ready": true
+    },
+    {
+      "id": 2,
+      "name": "Panzer IV",
+      "description": "Meistgebauter deutscher Panzer des Zweiten Weltkriegs",
+      "image_path": "images/002.png",
+      "audio_path": "audios/de/002.m4a",
+      "image_ready": true,
+      "audio_ready": true
+    },
+    {
+      "id": 3,
+      "name": "Tiger I",
+      "description": "Berühmter schwerer Panzer mit 88mm KwK 36",
+      "image_path": "images/003.png",
+      "audio_path": "audios/de/003.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 4,
+      "name": "Panther",
+      "description": "Ausgewogener mittelschwerer Panzer mit schräger Frontpanzerung",
+      "image_path": "images/004.png",
+      "audio_path": "audios/de/004.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 5,
+      "name": "Sturmgeschütz III",
+      "description": "Sturmgeschütz mit 75mm Kanone auf Panzer III Fahrgestell",
+      "image_path": "images/005.png",
+      "audio_path": "audios/de/005.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 6,
+      "name": "Jagdpanther",
+      "description": "Jagdpanzer auf Basis des Panther mit 88mm Pak 43",
+      "image_path": "images/006.png",
+      "audio_path": "audios/de/006.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 7,
+      "name": "Königstiger",
+      "description": "Schwerster Serienpanzer mit 88mm KwK 43",
+      "image_path": "images/007.png",
+      "audio_path": "audios/de/007.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 8,
+      "name": "Panzer I",
+      "description": "Erster deutscher Serienpanzer für Ausbildungszwecke",
+      "image_path": "images/008.png",
+      "audio_path": "audios/de/008.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 9,
+      "name": "Maus",
+      "description": "Überschwerer Panzerprototyp mit 128mm Hauptwaffe",
+      "image_path": "images/009.png",
+      "audio_path": "audios/de/009.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    },
+    {
+      "id": 10,
+      "name": "Jagdtiger",
+      "description": "Schwerster Jagdpanzer mit 128mm Pak 44",
+      "image_path": "images/010.png",
+      "audio_path": "audios/de/010.mp3",
+      "image_ready": false,
+      "audio_ready": false
+    }
+  ]
+}

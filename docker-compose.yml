@@ -1,8 +1,14 @@
 services:
   qr-audio:
-    build: .
+    container_name: qr-audio
+    build:
+      context: .
+      dockerfile: Dockerfile
     ports:
-      - "3111:3111"
+      - "${APP_PORT:-3111}:3111"
+      - "${STREAMS_PORT:-3112}:3112"
+    environment:
+      STREAMS_PORT: 3112
     volumes:
       - ./data:/app/data
     restart: unless-stopped
